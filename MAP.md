@@ -36,7 +36,7 @@ _Stop here unless you need to look up another ID._
 |---|---|---|---|---|---|
 | DOC-WAFA-0031 | `APP/APPROVED/AGREEMENT_RULES/RECORD/AGREEMENT_RULES_SPEC_CURRENT_VERSION_V1.md` | SPEC | LOCK 7 - agreement rules: the person owed confirms payments, only they mark it paid in full, the creator is… | DOC-WAFA-0009, DOC-WAFA-0012, DOC-WAFA-0032 | 5 |
 | DOC-WAFA-0032 | `APP/APPROVED/AGREEMENT_RULES/RECORD/LOCK_RECORD.md` | REGISTER | Agreement rules LOCK record - every LOCK with the Founder's exact words (core rule 11) | DOC-WAFA-0031 | 1 |
-| DOC-WAFA-0033 | `APP/APPROVED/AGREEMENT_RULES/BRIEFS/BUILD_BRIEF_2026-11-13_V1.md` | PLAN | Build brief for queue line 12 - LOCK 7 agreement rules | DOC-WAFA-0031, DOC-WAFA-0032 | 1 |
+| DOC-WAFA-0033 | `APP/APPROVED/AGREEMENT_RULES/BRIEFS/BUILD_BRIEF_2026-11-13_V1.md` | PLAN | Build brief for queue line 12 - LOCK 7 agreement rules | DOC-WAFA-0031, DOC-WAFA-0032 | 2 |
 
 ### APP: AGREEMENTS
 
@@ -126,8 +126,8 @@ _Stop here unless you need to look up another ID._
 
 | ID | File | Type | Purpose | Links | KB |
 |---|---|---|---|---|---|
-| DOC-WAFA-0007 | `APP/APPROVED/BUILD_QUEUE.md` | REGISTER | Build queue - every LOCKed brief waits here; Codex builds WAITING lines at 01:00 or on GO (charters rule 9) | AD-AIOS-115 | 12 |
-| DOC-WAFA-0008 | `APP/APPROVED/QUESTIONS.md` | REGISTER | Codex's questions for the WAFA chat - Codex never asks Shakeel in chat; he files the question here, marks… | AD-AIOS-116 | 11 |
+| DOC-WAFA-0007 | `APP/APPROVED/BUILD_QUEUE.md` | REGISTER | Build queue - every LOCKed brief waits here; Codex builds WAITING lines at 01:00 or on GO (charters rule 9) | AD-AIOS-115 | 14 |
+| DOC-WAFA-0008 | `APP/APPROVED/QUESTIONS.md` | REGISTER | Codex's questions for the WAFA chat - Codex never asks Shakeel in chat; he files the question here, marks… | AD-AIOS-116 | 16 |
 
 ## Old versions (1) — superseded or retired; open only to check history
 

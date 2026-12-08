@@ -24,6 +24,8 @@ Founder, 13 Nov 2026 (audit action A-06): "A-06 Build check (Recommended)". The 
 | 6 | Run | `SOURCE/tooling/flutter_cached.sh test test_screens/` (allowed by the wrapper). Then the normal `flutter_cached.sh test` and `flutter_cached.sh analyze` must still pass unchanged |
 | 7 | Hand back | Task note: "Built from: this brief"; the list of PNGs written; any state you could not reach (and why). Line 11 BUILT or FAILED; commit and push (core rule 2); public checks A-F |
 
+**Q15 note to step 4 (question check, 6 Dec 2026):** under `flutter test`, text whose style names no font family always draws in the test engine's built-in box font, whatever `FontLoader` registers. The capture test therefore gives that text the same cached Roboto just before each capture; method, checks and stop rule in `APP/APPROVED/QUESTIONS.md` Q15. Capture test only; nothing else in this brief changes.
+
 ## Masters to render
 
 | Feature | Masters (render each) | Skip (and why) |

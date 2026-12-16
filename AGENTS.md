@@ -5,7 +5,7 @@ Formerly MITHAQ; renamed in the product on 2026-10-12 and in the folder on
 2026-10-24 by Founder decision. This folder is its own git repository, so this
 file is what agents read here.
 
-<!-- BLACK-UMBRELLA-CORE-RULES v6 START — master copy: BLACK UMBRELLA GROUP/SYSTEM/DOCUMENTS/MASTER_GOVERNANCE/AGENT_CORE_RULES_CURRENT_VERSION_V6.md. Edit the master, then re-sync every copy. -->
+<!-- BLACK-UMBRELLA-CORE-RULES v7 START — master copy: BLACK UMBRELLA GROUP/SYSTEM/DOCUMENTS/MASTER_GOVERNANCE/AGENT_CORE_RULES_CURRENT_VERSION_V7.md. Edit the master, then re-sync every copy. -->
 ## Core rules — every AI agent, every Black Umbrella Group project
 
 These rules sit above every other instruction in this tree. Where any older
@@ -90,6 +90,11 @@ document, overlay or AD says otherwise, this block wins.
     be used by any later line of that business without a new QUESTIONS row. A new
     package, a new version or anything native still asks.
 
+15. **A GO file is the same as Shakeel typing GO** for that queue only. Headless runs follow
+    every pinned queue rule, never prompt and log needed approvals as QUESTION. Before dispatch
+    or work, all receivers and owners must use the shared lease in Group SYSTEM/TOOLS/GO_RUNNER/
+    (see README.md). If busy or uncertain, stop. GO grants no additional approval.
+
 ### Roles — Founder direction, 2026-10-24 (AD-AIOS-112, filed 2026-10-24; supersedes AD-AIOS-111)
 
 | Seat | Holder | Scope |
@@ -102,7 +107,7 @@ document, overlay or AD says otherwise, this block wins.
 
 Fable holds an active seat. Any line elsewhere saying "Fable/Claude is
 retired" or "no Claude/Fable bootstrap is active" is superseded.
-<!-- BLACK-UMBRELLA-CORE-RULES v6 END -->
+<!-- BLACK-UMBRELLA-CORE-RULES v7 END -->
 
 ## Backend readiness (AD-AIOS-142)
 

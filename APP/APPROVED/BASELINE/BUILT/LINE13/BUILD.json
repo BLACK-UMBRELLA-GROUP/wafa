@@ -1,0 +1,526 @@
+{
+  "queue_line": 13,
+  "action": "OA-AIOS-452",
+  "brief": "DOC-WAFA-0030",
+  "built_from": "APP/APPROVED/BASELINE/BRIEFS/BUILD_BRIEF_2026-11-13_V1.md",
+  "brief_sha256": "d1fdb8659fb1479836c01c28181487d533b208e39a44ebacfe86e815516c937c",
+  "disposition": "BUILT",
+  "source_commit_sha": "5a21272c797ab52a1ea40b2b7e8af190dc2beb8b",
+  "flutter_version": "3.44.2",
+  "build_mode": "flutter test (debug, capture only)",
+  "timestamp_uk": "2026-12-16T16:06:19.929701+00:00",
+  "surface": {
+    "logical": [
+      430,
+      932
+    ],
+    "pixel_ratio": 3
+  },
+  "capture_test": {
+    "path": "SOURCE/test_screens/build_check_renders_test.dart",
+    "sha256": "0226b678bd9feac8b4473ffefe28734aea69e39127118abb2f5ea977e2795ca0",
+    "resume": "Q16 unchanged. The superseded Q15 source is preserved with a .held suffix outside Dart discovery."
+  },
+  "control": {
+    "labels": [
+      "iiii",
+      "MMMM"
+    ],
+    "before": [
+      56.0,
+      56.0
+    ],
+    "after": [
+      14.84765625,
+      49.0546875
+    ],
+    "units": "logical px",
+    "isolated_pass": true,
+    "in_suite_pass": true
+  },
+  "cached_font_sha256": {
+    "Roboto-Regular.ttf": "79e851404657dac2106b3d22ad256d47824a9a5765458edb72c9102a45816d95",
+    "Roboto-Medium.ttf": "f205cc511821ea56078a105557fcea6253129404d411c997e1866fbd006abb68",
+    "Roboto-Bold.ttf": "7d0b991ee3e0be7af01ad7ea8cd2beea6c00a25e679a0226b6737f079aafff86",
+    "MaterialIcons-Regular.otf": "d9865b671a09d683d13a863089d8825e0f61a37696ce5d7d448bc8023aa62453"
+  },
+  "checks": {
+    "route": "SOURCE/tooling/flutter_cached.sh",
+    "test test_screens/ --plain-name \"Q15 FilledButton control\"": "1 passed, no captures",
+    "test test_screens/": "10 passed including the control, 26 PNGs",
+    "test": "116 passed",
+    "analyze": "No issues found"
+  },
+  "q10_crop": {
+    "source": "w01",
+    "anchor": "BrandMark vertical centre",
+    "x": 60,
+    "y": 29,
+    "width": 1170,
+    "height": 120,
+    "rgba_matches_source": true
+  },
+  "review": {
+    "images": "All 26 requested states reached and visually reviewed. Words render as text. All PNGs match the held Q16 image hashes. Filenames, dimensions and PNG integrity verified.",
+    "independent": "Separate reviews of the capture source and the 13 agreement and verification frames confirmed the control, crop and symbol counts.",
+    "paragraphs_filled": "Distinct paragraphs given Roboto since the previous capture, including before scrolling.",
+    "symbols": {
+      "U+2713": "Q14 capture font limit. Eight missing badge ticks.",
+      "U+25BE": "Q16 capture font limit. Eleven missing role arrows."
+    },
+    "handover": "The WAFA main chat compares the paired files and records its design review before line 12. No app or design changes."
+  },
+  "frames": [
+    {
+      "path": "APP/APPROVED/DASHBOARD/BUILT/w01_home__needs_you.png",
+      "master_path": "APP/APPROVED/DASHBOARD/MASTERS/w01_home__needs_you.png",
+      "sha256": "3fff8bbb670db9fe74bdf1fe99b1e8bfd5897d66f6dcac6049ea33a4d05e8317",
+      "master_sha256": "2396970b45ce31c9b7031de26afb3cd7dca2e1c538903abe26258f30d437405b",
+      "dimensions": [
+        1290,
+        2796
+      ],
+      "bytes": 234597,
+      "paragraphs_filled": 1,
+      "missing_root_families": [],
+      "exception": null,
+      "word_blocks": false,
+      "missing_symbols": {},
+      "viewport": "The demo clock shows 21 Oct. Family support is due soon. Drafts shows zero."
+    },
+    {
+      "path": "APP/APPROVED/DASHBOARD/BUILT/w02_home__nothing_needs_you.png",
+      "master_path": "APP/APPROVED/DASHBOARD/MASTERS/w02_home__nothing_needs_you.png",
+      "sha256": "a10566143ebc685918ef1d621ff4728317171c14a61ebbdbda21e0e8e6f4a6bf",
+      "master_sha256": "784f05bcfeaa7019a85fefec89ef99260bd876c131d88728949ccebb8c07276d",
+      "dimensions": [
+        1290,
+        2796
+      ],
+      "bytes": 195390,
+      "paragraphs_filled": 1,
+      "missing_root_families": [],
+      "exception": null,
+      "word_blocks": false,
+      "missing_symbols": {},
+      "viewport": "The calm fixture shows two active agreements and no debug banner."
+    },
+    {
+      "path": "APP/APPROVED/DASHBOARD/BUILT/w03_home__new_member.png",
+      "master_path": "APP/APPROVED/DASHBOARD/MASTERS/w03_home__new_member.png",
+      "sha256": "a4d9b4f0531ccd565cdb452c56c2cd1f64fc43394b5cd3bf3fbe41f0f067c07f",
+      "master_sha256": "a443a7af11c8b6992b71d42f1a8416c440d368fb8da2c0e9c7cb071afd400431",
+      "dimensions": [
+        1290,
+        2796
+      ],
+      "bytes": 129311,
+      "paragraphs_filled": 2,
+      "missing_root_families": [],
+      "exception": null,
+      "word_blocks": false,
+      "missing_symbols": {}
+    },
+    {
+      "path": "APP/APPROVED/DASHBOARD/BUILT/w06_section__list.png",
+      "master_path": "APP/APPROVED/DASHBOARD/MASTERS/w06_section__list.png",
+      "sha256": "b8ae106e7761145c0ee47c8fe69788ef6f434dfab31267f4deac3eba325f0217",
+      "master_sha256": "bd0ca70e8d59f961beeb1126e3d719ce7c73b77f9c3072987601a22b16ae38be",
+      "dimensions": [
+        1290,
+        2796
+      ],
+      "bytes": 69600,
+      "paragraphs_filled": 0,
+      "missing_root_families": [],
+      "exception": null,
+      "word_blocks": false,
+      "missing_symbols": {}
+    },
+    {
+      "path": "APP/APPROVED/DASHBOARD/BUILT/w07_section__empty.png",
+      "master_path": "APP/APPROVED/DASHBOARD/MASTERS/w07_section__empty.png",
+      "sha256": "1e0d09fc64b88d7247d823fb7b9a26f4466c46606afe818adc78253f66ba5654",
+      "master_sha256": "87671eadb500a10da340369844757fd84bf4431c22db2b577cc18c368db1ef90",
+      "dimensions": [
+        1290,
+        2796
+      ],
+      "bytes": 71480,
+      "paragraphs_filled": 0,
+      "missing_root_families": [],
+      "exception": null,
+      "word_blocks": false,
+      "missing_symbols": {},
+      "viewport": "The empty state is low in the frame."
+    },
+    {
+      "path": "APP/APPROVED/AGREEMENTS/BUILT/w08_create__type.png",
+      "master_path": "APP/APPROVED/AGREEMENTS/MASTERS/w08_create__type.png",
+      "sha256": "8681868943969bf4bd72fba157d806658cadf5ee3f64ade626ba8cee318ac0f9",
+      "master_sha256": "db97e84db20963b983e7b37d5f06a7359fe9826f99eab3a86e73ddcbf8adbaab",
+      "dimensions": [
+        1290,
+        2796
+      ],
+      "bytes": 253541,
+      "paragraphs_filled": 3,
+      "missing_root_families": [],
+      "exception": null,
+      "word_blocks": false,
+      "missing_symbols": {},
+      "viewport": "The loan is selected initially. Custom is further down the list."
+    },
+    {
+      "path": "APP/APPROVED/AGREEMENTS/BUILT/w09_create__type_scrolled.png",
+      "master_path": "APP/APPROVED/AGREEMENTS/MASTERS/w09_create__type_scrolled.png",
+      "sha256": "7e6f86b6bca6211b14a5d5cdbe78f1b12c1defe632098be92166936fa98f8620",
+      "master_sha256": "a21fbdbf08473434d9043b105bf414484afc842c4134b431d171ad6fe25c9976",
+      "dimensions": [
+        1290,
+        2796
+      ],
+      "bytes": 245140,
+      "paragraphs_filled": 0,
+      "missing_root_families": [],
+      "exception": null,
+      "word_blocks": false,
+      "missing_symbols": {},
+      "viewport": "Bottom reached. Part of the introduction is visible at the top edge."
+    },
+    {
+      "path": "APP/APPROVED/AGREEMENTS/BUILT/w10_create__details_equal.png",
+      "master_path": "APP/APPROVED/AGREEMENTS/MASTERS/w10_create__details_equal.png",
+      "sha256": "f108b0ae48b731ae96a4785afc7964b2871e15688a2a938f50ef19aaeaeb7108",
+      "master_sha256": "c34e103dbc55bbd7ff7196bbc41ac6bd79dae0443cdfd8a5fddbd41b1ccb3145",
+      "dimensions": [
+        1290,
+        2796
+      ],
+      "bytes": 200803,
+      "paragraphs_filled": 4,
+      "missing_root_families": [],
+      "exception": null,
+      "word_blocks": false,
+      "missing_symbols": {
+        "U+2713": 1,
+        "U+25BE": 3
+      },
+      "viewport": "Due date is below the visible area."
+    },
+    {
+      "path": "APP/APPROVED/AGREEMENTS/BUILT/w11_create__details_set.png",
+      "master_path": "APP/APPROVED/AGREEMENTS/MASTERS/w11_create__details_set.png",
+      "sha256": "15187423c2c1e658c1bd16afba087184d4606bd89d2bc9c41a6ddfa7c6265f36",
+      "master_sha256": "c3e05fbe8c4bb56169410989d87978ce7de9d91adcb3e009fdb3fa42c039b045",
+      "dimensions": [
+        1290,
+        2796
+      ],
+      "bytes": 211957,
+      "paragraphs_filled": 4,
+      "missing_root_families": [],
+      "exception": null,
+      "word_blocks": false,
+      "missing_symbols": {
+        "U+2713": 1,
+        "U+25BE": 3
+      },
+      "viewport": "The date value is partially visible above the fixed action."
+    },
+    {
+      "path": "APP/APPROVED/AGREEMENTS/BUILT/w12_create__details_error.png",
+      "master_path": "APP/APPROVED/AGREEMENTS/MASTERS/w12_create__details_error.png",
+      "sha256": "6f203a3fecc1ce8ece9d2fcc42eac80409a97dfba0fe474b07209fb994788b6a",
+      "master_sha256": "415ef41ffc4aab52532ed8ca5d0173dbfe8e3483156ffd8e27b9ca74c5e9a12b",
+      "dimensions": [
+        1290,
+        2796
+      ],
+      "bytes": 199691,
+      "paragraphs_filled": 4,
+      "missing_root_families": [],
+      "exception": null,
+      "word_blocks": false,
+      "missing_symbols": {
+        "U+2713": 1,
+        "U+25BE": 3
+      },
+      "viewport": "The date heading is clipped. The error message is fully visible."
+    },
+    {
+      "path": "APP/APPROVED/AGREEMENTS/BUILT/w13_create__review.png",
+      "master_path": "APP/APPROVED/AGREEMENTS/MASTERS/w13_create__review.png",
+      "sha256": "2850ecbd683f0464765c9677e730cff08901e0a3fcb95dd89e60c51b8b067166",
+      "master_sha256": "2c47455a4bdc8fec724001e00cab04879bc7d6eb0b50cdf3633f64e3ae03b586",
+      "dimensions": [
+        1290,
+        2796
+      ],
+      "bytes": 203461,
+      "paragraphs_filled": 1,
+      "missing_root_families": [],
+      "exception": null,
+      "word_blocks": false,
+      "missing_symbols": {
+        "U+2713": 1
+      }
+    },
+    {
+      "path": "APP/APPROVED/AGREEMENTS/BUILT/w14_agreement__many_people.png",
+      "master_path": "APP/APPROVED/AGREEMENTS/MASTERS/w14_agreement__many_people.png",
+      "sha256": "1f1a7b6fc40ac4c3faef61c72ce1fad7dfd7bd612b456d68d7881d01f5c9c3d5",
+      "master_sha256": "97c07f48c9461e6d39b36cc08b6be135ca4fcd35954c91e27cd53ce28a6817c6",
+      "dimensions": [
+        1290,
+        2796
+      ],
+      "bytes": 224574,
+      "paragraphs_filled": 12,
+      "missing_root_families": [],
+      "exception": null,
+      "word_blocks": false,
+      "missing_symbols": {
+        "U+2713": 1
+      },
+      "viewport": "The visible section ends at the evidence meter above the fixed actions."
+    },
+    {
+      "path": "APP/APPROVED/AGREEMENTS/BUILT/w16_create__custom_warning.png",
+      "master_path": "APP/APPROVED/AGREEMENTS/MASTERS/w16_create__custom_warning.png",
+      "sha256": "ede4411285b24fad409f454df972c151cbe5009d43659d10eca73511a09f85b2",
+      "master_sha256": "04dabf92dc2fd630db0237800d08e4ae801a62737d11ad43886a1bdbb2ce6302",
+      "dimensions": [
+        1290,
+        2796
+      ],
+      "bytes": 197051,
+      "paragraphs_filled": 5,
+      "missing_root_families": [],
+      "exception": null,
+      "word_blocks": false,
+      "missing_symbols": {
+        "U+2713": 1,
+        "U+25BE": 2
+      },
+      "viewport": "Bottom reached. The full warning is visible."
+    },
+    {
+      "path": "APP/APPROVED/VERIFICATION/BUILT/w17_profile.png",
+      "master_path": "APP/APPROVED/VERIFICATION/MASTERS/w17_profile.png",
+      "sha256": "0d3fe118159493462a0e653dd21d112f71ddf2851bb5f37b17e7157abd579194",
+      "master_sha256": "b43884e4565c11ce19ad3f7d5d29a6cdf741ef691c4941ea0f6e908517103f96",
+      "dimensions": [
+        1290,
+        2796
+      ],
+      "bytes": 216722,
+      "paragraphs_filled": 0,
+      "missing_root_families": [],
+      "exception": null,
+      "word_blocks": false,
+      "missing_symbols": {},
+      "viewport": "The contacts subtitle meets the lower scroll boundary."
+    },
+    {
+      "path": "APP/APPROVED/VERIFICATION/BUILT/w18_verification__email_only.png",
+      "master_path": "APP/APPROVED/VERIFICATION/MASTERS/w18_verification__email_only.png",
+      "sha256": "3e4ba63997a0edf0b5181cf2822c0991ef7940c8e54fe83120f6a157c9901d96",
+      "master_sha256": "ca634619e0f3d4e582017a7ffb2537ba51c9ab4adaaa5e2e56d7cdccd734818d",
+      "dimensions": [
+        1290,
+        2796
+      ],
+      "bytes": 224069,
+      "paragraphs_filled": 3,
+      "missing_root_families": [],
+      "exception": null,
+      "word_blocks": false,
+      "missing_symbols": {}
+    },
+    {
+      "path": "APP/APPROVED/VERIFICATION/BUILT/w19_verification__basic.png",
+      "master_path": "APP/APPROVED/VERIFICATION/MASTERS/w19_verification__basic.png",
+      "sha256": "9f1a4114315f20d9deb0f92f6e609439adfa4a666ac84cac7f67a374ae40a353",
+      "master_sha256": "c07b4ed2c95e24a3691f0b727ef3c31bdfe0aaa2ceac2b3dbc7c24e82f4e82f4",
+      "dimensions": [
+        1290,
+        2796
+      ],
+      "bytes": 230457,
+      "paragraphs_filled": 1,
+      "missing_root_families": [],
+      "exception": null,
+      "word_blocks": false,
+      "missing_symbols": {}
+    },
+    {
+      "path": "APP/APPROVED/VERIFICATION/BUILT/w20_verification__verified.png",
+      "master_path": "APP/APPROVED/VERIFICATION/MASTERS/w20_verification__verified.png",
+      "sha256": "6338a6dd6a919d312e512c71070d47b3e08b41b5f5d90ce5b5589affb9f1fb1f",
+      "master_sha256": "cb279f83c0d1a6f111d956c436dd8ab367c38a579385e8cba3ab70c337de1553",
+      "dimensions": [
+        1290,
+        2796
+      ],
+      "bytes": 226168,
+      "paragraphs_filled": 0,
+      "missing_root_families": [],
+      "exception": null,
+      "word_blocks": false,
+      "missing_symbols": {
+        "U+2713": 1
+      }
+    },
+    {
+      "path": "APP/APPROVED/TRACK_RECORD/BUILT/w21_track_record__mine_shared.png",
+      "master_path": "APP/APPROVED/TRACK_RECORD/MASTERS/w21_track_record__mine_shared.png",
+      "sha256": "a049aa1cdbdaf4408aebc58d338b0083802c16ca6d28613c86893103a0ebe058",
+      "master_sha256": "af8c97f080b3066e84f6eb4dde569ec23b2253a6b27a3ac40827350db4d0c680",
+      "dimensions": [
+        1290,
+        2796
+      ],
+      "bytes": 174938,
+      "paragraphs_filled": 0,
+      "missing_root_families": [],
+      "exception": null,
+      "word_blocks": false,
+      "missing_symbols": {}
+    },
+    {
+      "path": "APP/APPROVED/TRACK_RECORD/BUILT/w22_track_record__mine_private.png",
+      "master_path": "APP/APPROVED/TRACK_RECORD/MASTERS/w22_track_record__mine_private.png",
+      "sha256": "046b220b537121fddbcca98952d216e1d9f1e2c41d13083af32de3ed894bef65",
+      "master_sha256": "fa358f7b95890f1400f47f0116bc2df515dd11cfc138e59030748d6fa5588fa9",
+      "dimensions": [
+        1290,
+        2796
+      ],
+      "bytes": 177143,
+      "paragraphs_filled": 0,
+      "missing_root_families": [],
+      "exception": null,
+      "word_blocks": false,
+      "missing_symbols": {}
+    },
+    {
+      "path": "APP/APPROVED/TRACK_RECORD/BUILT/w23_track_record__other_person.png",
+      "master_path": "APP/APPROVED/TRACK_RECORD/MASTERS/w23_track_record__other_person.png",
+      "sha256": "6126ab2f129b6906ed3f8de1bbcf4c2fe1f0ae035329aeb183f1d6a9828239d5",
+      "master_sha256": "fe3eae3019d239f33d58fc2bb901a93d9c2830eae0bcb9a6b99a84d054a2932c",
+      "dimensions": [
+        1290,
+        2796
+      ],
+      "bytes": 149093,
+      "paragraphs_filled": 0,
+      "missing_root_families": [],
+      "exception": null,
+      "word_blocks": false,
+      "missing_symbols": {}
+    },
+    {
+      "path": "APP/APPROVED/EVIDENCE/BUILT/w24_evidence__list_signed.png",
+      "master_path": "APP/APPROVED/EVIDENCE/MASTERS/w24_evidence__list_signed.png",
+      "sha256": "5807964ced33821d59ac11b1ece4927fd3f961517f2189553abb37c0d668915f",
+      "master_sha256": "d7ed7d70467d7eb485e8976b2dcf0c0fa4a04fdf2a25643513225dc335138ba0",
+      "dimensions": [
+        1290,
+        2796
+      ],
+      "bytes": 223507,
+      "paragraphs_filled": 8,
+      "missing_root_families": [],
+      "exception": null,
+      "word_blocks": false,
+      "missing_symbols": {},
+      "viewport": "The bottom edge of the copy button is cropped. Its label is visible."
+    },
+    {
+      "path": "APP/APPROVED/EVIDENCE/BUILT/w25_evidence__add.png",
+      "master_path": "APP/APPROVED/EVIDENCE/MASTERS/w25_evidence__add.png",
+      "sha256": "dfe2c6a44fa123c5967adeed9a68bb4ccd9a3b034c62abe67d959e1d0d9b6530",
+      "master_sha256": "b723f0a71bcacb3371437ca8af928f238c1db295ce85fde8d85482dbe00361a5",
+      "dimensions": [
+        1290,
+        2796
+      ],
+      "bytes": 182948,
+      "paragraphs_filled": 2,
+      "missing_root_families": [],
+      "exception": null,
+      "word_blocks": false,
+      "missing_symbols": {}
+    },
+    {
+      "path": "APP/APPROVED/EVIDENCE/BUILT/w26_evidence__empty.png",
+      "master_path": "APP/APPROVED/EVIDENCE/MASTERS/w26_evidence__empty.png",
+      "sha256": "f5f8ebdfc0461ad86ed78396e18001945ff3fd8e791a28453f97e83376251a58",
+      "master_sha256": "2500d2e41afa64e73230e8cb7a058fe1a19b3e0d7edd291f629e5d82531cc514",
+      "dimensions": [
+        1290,
+        2796
+      ],
+      "bytes": 222240,
+      "paragraphs_filled": 8,
+      "missing_root_families": [],
+      "exception": null,
+      "word_blocks": false,
+      "missing_symbols": {},
+      "viewport": "The lower edge of the record card is cropped. The action labels are visible."
+    },
+    {
+      "path": "APP/APPROVED/EVIDENCE/BUILT/w27_evidence__draft_removable.png",
+      "master_path": "APP/APPROVED/EVIDENCE/MASTERS/w27_evidence__draft_removable.png",
+      "sha256": "67d96c058c61f55d710b04df0feacd48d44476a684179a0a8bb1ce53254061a3",
+      "master_sha256": "f559390168ca53b072efb9d327c3c402dbd5de0928130818abaf1cdc290ab655",
+      "dimensions": [
+        1290,
+        2796
+      ],
+      "bytes": 209754,
+      "paragraphs_filled": 7,
+      "missing_root_families": [],
+      "exception": null,
+      "word_blocks": false,
+      "missing_symbols": {},
+      "viewport": "The people section begins at the bottom of the frame."
+    },
+    {
+      "path": "APP/APPROVED/BRAND/BUILT/w30_in_app_mark__home_top.png",
+      "master_path": "APP/APPROVED/BRAND/MASTERS/w30_in_app_mark__home_top.png",
+      "sha256": "0d6d8a226dd31f63c9bc95ab689cbd287595d1468ab58a072dfe5726e6238d2e",
+      "master_sha256": "c3e78533c7d65c9f2f41bfaef1cbdd49c56f1532794331cd46cdf0739c98dfbe",
+      "dimensions": [
+        1170,
+        120
+      ],
+      "bytes": 14623,
+      "paragraphs_filled": 0,
+      "missing_root_families": [],
+      "exception": null,
+      "word_blocks": false,
+      "missing_symbols": {},
+      "viewport": "Brand header only. The greeting is outside the crop."
+    },
+    {
+      "path": "APP/APPROVED/VERIFICATION/BUILT/w31_verification__who_paid.png",
+      "master_path": "APP/APPROVED/VERIFICATION/MASTERS/w31_verification__who_paid.png",
+      "sha256": "c5fd0673b73bf954caae23a0e36c040b9b494e12842a1a522f4ea4d6ec443938",
+      "master_sha256": "375ea13b0aa8ec161d7bd64c148af18916cbcdc99773f48744083666ee18a8ee",
+      "dimensions": [
+        1290,
+        2796
+      ],
+      "bytes": 84774,
+      "paragraphs_filled": 16,
+      "missing_root_families": [],
+      "exception": null,
+      "word_blocks": false,
+      "missing_symbols": {
+        "U+2713": 1
+      }
+    }
+  ]
+}

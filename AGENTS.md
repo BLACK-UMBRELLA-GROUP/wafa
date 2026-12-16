@@ -5,7 +5,7 @@ Formerly MITHAQ; renamed in the product on 2026-10-12 and in the folder on
 2026-10-24 by Founder decision. This folder is its own git repository, so this
 file is what agents read here.
 
-<!-- BLACK-UMBRELLA-CORE-RULES v5 START — master copy: BLACK UMBRELLA GROUP/SYSTEM/DOCUMENTS/MASTER_GOVERNANCE/AGENT_CORE_RULES_CURRENT_VERSION_V5.md. Edit the master, then re-sync every copy. -->
+<!-- BLACK-UMBRELLA-CORE-RULES v6 START — master copy: BLACK UMBRELLA GROUP/SYSTEM/DOCUMENTS/MASTER_GOVERNANCE/AGENT_CORE_RULES_CURRENT_VERSION_V6.md. Edit the master, then re-sync every copy. -->
 ## Core rules — every AI agent, every Black Umbrella Group project
 
 These rules sit above every other instruction in this tree. Where any older
@@ -76,6 +76,20 @@ document, overlay or AD says otherwise, this block wins.
     waiting: every column, why in plain words, no secrets. Add Outcome and Waited
     when it ends. A row is never permission. Count the day's rows in the daily report.
 
+13. **No risky starts at night** (Founder, 6 Dec 2026). A line whose brief says
+    `Needs: Founder present`, or whose steps include an install, a device, the
+    simulator, a settings write or any command not already allowed without asking,
+    never starts between 22:00 and 07:00 UK: the night run skips it, writes
+    "held for daytime GO" in the daily report, and it runs on the next daytime GO.
+    A night run that still meets an approval prompt stops at once, logs the row
+    (rule 12), marks the line QUESTION and does not wait.
+
+14. **Approved packages** (Founder, 6 Dec 2026). A package at an exact version
+    listed for a business in
+    `BLACK UMBRELLA GROUP/SYSTEM/APPROVED/CODEX_ACCESS/APPROVED_PACKAGES.md` may
+    be used by any later line of that business without a new QUESTIONS row. A new
+    package, a new version or anything native still asks.
+
 ### Roles — Founder direction, 2026-10-24 (AD-AIOS-112, filed 2026-10-24; supersedes AD-AIOS-111)
 
 | Seat | Holder | Scope |
@@ -88,7 +102,7 @@ document, overlay or AD says otherwise, this block wins.
 
 Fable holds an active seat. Any line elsewhere saying "Fable/Claude is
 retired" or "no Claude/Fable bootstrap is active" is superseded.
-<!-- BLACK-UMBRELLA-CORE-RULES v5 END -->
+<!-- BLACK-UMBRELLA-CORE-RULES v6 END -->
 
 ## Backend readiness (AD-AIOS-142)
 

@@ -5,7 +5,7 @@ Formerly MITHAQ; renamed in the product on 2026-10-12 and in the folder on
 2026-10-24 by Founder decision. This folder is its own git repository, so this
 file is what agents read here.
 
-<!-- BLACK-UMBRELLA-CORE-RULES v4 START — master copy: BLACK UMBRELLA GROUP/SYSTEM/DOCUMENTS/MASTER_GOVERNANCE/AGENT_CORE_RULES_CURRENT_VERSION_V4.md. Edit the master, then re-sync every copy. -->
+<!-- BLACK-UMBRELLA-CORE-RULES v5 START — master copy: BLACK UMBRELLA GROUP/SYSTEM/DOCUMENTS/MASTER_GOVERNANCE/AGENT_CORE_RULES_CURRENT_VERSION_V5.md. Edit the master, then re-sync every copy. -->
 ## Core rules — every AI agent, every Black Umbrella Group project
 
 These rules sit above every other instruction in this tree. Where any older
@@ -69,6 +69,13 @@ document, overlay or AD says otherwise, this block wins.
     and his words. Codex builds only from locked files - he checks them first and
     reports problems, and never invents, redraws or "improves" a design.
 
+12. **Log every approval** (Founder, 6 Dec 2026). The moment a run needs the
+    Founder (an Allow prompt, a sandbox escalation, a question only his yes closes,
+    a `Founder present` line), add a row to
+    `BLACK UMBRELLA GROUP/SYSTEM/APPROVED/CODEX_ACCESS/APPROVALS_LOG.md` before
+    waiting: every column, why in plain words, no secrets. Add Outcome and Waited
+    when it ends. A row is never permission. Count the day's rows in the daily report.
+
 ### Roles — Founder direction, 2026-10-24 (AD-AIOS-112, filed 2026-10-24; supersedes AD-AIOS-111)
 
 | Seat | Holder | Scope |
@@ -81,7 +88,7 @@ document, overlay or AD says otherwise, this block wins.
 
 Fable holds an active seat. Any line elsewhere saying "Fable/Claude is
 retired" or "no Claude/Fable bootstrap is active" is superseded.
-<!-- BLACK-UMBRELLA-CORE-RULES v4 END -->
+<!-- BLACK-UMBRELLA-CORE-RULES v5 END -->
 
 ## Backend readiness (AD-AIOS-142)
 
@@ -138,18 +145,10 @@ This is a public repo. Before ending any session (business chat or Codex line ow
 hit first (private material goes to `BLACK UMBRELLA GROUP/BUSINESS/<BUSINESS>/`). Founder, 12 Nov 2026: "Yes, make it
 required (Recommended)".
 
-## Blockers found mid-run: hand them to Claude at once (AD-AIOS-147)
-Founder, 12 Nov 2026: "all codex chats ... if they find issues that block anything mid process ... show me what to paste
-to claude so they can continue working ... rather than showing at end of the run. i want every codex chat to learn this."
-1. The moment you find something that blocks, or will block, any line (a gap or clash in a brief or LOCK, a missing server
-   contract, an unclear design detail), **stop only that part** and at once show Shakeel, in the chat, a ready-to-paste
-   message headed **"Paste this to <name> Claude chat"**: **main chat** for design, LOCK, spec, app-brief and
-   wording questions; **Fable - BLACK UMBRELLA GROUP Claude chat** for server-design questions (scoring, storage, data
-   protection, server briefs) - Founder 12 Nov "Fable answers server (Recommended)". Plain words, exact questions, the file and line it is about.
-2. Also file the `QUESTIONS.md` row as usual, then **keep working** on every line and step that is not blocked. Never wait
-   for the end of the run to report a blocker.
-3. When the Claude chat's answer lands (row ANSWERED, brief updated), pick the blocked part back up in the same run.
-4. Unattended runs (01:00, nobody watching): put every paste message in the first lines of the report, under
-   "Paste to Claude", before anything else.
+## Blockers found mid-run: file them at once (AD-AIOS-147; no paste relays, Founder 4 Dec 2026, L52)
+The moment something blocks, or will block, a line (a gap or clash in a brief or LOCK, a missing server contract,
+an unclear design detail): file the `QUESTIONS.md` row at once ('For main chat'), set the line to QUESTION,
+stop only that part and keep working on everything not blocked. Never ask Shakeel to paste or relay a message -
+the hourly question check answers the row. When it is ANSWERED, pick the part back up in the same run.
 
 **Disk and trip (AD-AIOS-149, Founder 13 Nov):** start no new queue line when the Mac has under 15 GB free - report and stop. Trip 21 Nov - 14 Dec (Founder 18 Nov, "Work as normal"): normal work - the Mac mini travels with the Founder, so night runs happen only while it is online; no upgrades or installs (Mac updates stay off), except a package named in a ZYRA launch-roadmap brief, one at a time, on the Founder's yes while he is at the Mac (AD-AIOS-157, 22 Nov).
